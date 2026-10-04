@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner-direct-single.svg)](https://stand-with-ukraine.pp.ua)
+
 # Kavun Benchmark
 
 Comparison of embeddable scripting engines for Go, focused on the repeated-execution use case (game NPC logic, smart
