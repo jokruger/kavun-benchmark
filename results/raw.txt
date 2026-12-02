@@ -1,364 +1,364 @@
-host_numcpu: 12
-host_gomaxprocs: 12
-host_goversion: go1.26.4
-host_totalmem: 16.00 GB
-host_timestamp: 2026-09-01T12:30:32Z
+host_numcpu: 18
+host_gomaxprocs: 18
+host_goversion: go1.27.4
+host_totalmem: 24.00 GB
+host_timestamp: 2026-12-02T12:28:33Z
 PASS
-ok  	github.com/jokruger/kavun-benchmark/bench	0.614s
+ok  	github.com/jokruger/kavun-benchmark/bench	0.227s
 goos: darwin
-goarch: amd64
+goarch: arm64
 pkg: github.com/jokruger/kavun-benchmark/bench/goja
-cpu: Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
-BenchmarkGoja/fib-12         	      34	  34122250 ns/op	    8152 B/op	     392 allocs/op
-BenchmarkGoja/fib-12         	      33	  34050258 ns/op	    8152 B/op	     392 allocs/op
-BenchmarkGoja/fib-12         	      33	  33867847 ns/op	    8152 B/op	     392 allocs/op
-BenchmarkGoja/fib-12         	      32	  37415239 ns/op	    8152 B/op	     392 allocs/op
-BenchmarkGoja/fib-12         	      32	  33911502 ns/op	    8152 B/op	     392 allocs/op
-BenchmarkGoja/fib_tail-12    	  186985	      5473 ns/op	    5200 B/op	      23 allocs/op
-BenchmarkGoja/fib_tail-12    	  205287	      5484 ns/op	    5200 B/op	      23 allocs/op
-BenchmarkGoja/fib_tail-12    	  205339	      5486 ns/op	    5200 B/op	      23 allocs/op
-BenchmarkGoja/fib_tail-12    	  205480	      5492 ns/op	    5200 B/op	      23 allocs/op
-BenchmarkGoja/fib_tail-12    	  218151	      5482 ns/op	    5200 B/op	      23 allocs/op
-BenchmarkGoja/loop_sum-12    	     277	   4241268 ns/op	 1117997 B/op	   39729 allocs/op
-BenchmarkGoja/loop_sum-12    	     282	   4234126 ns/op	 1117995 B/op	   39729 allocs/op
-BenchmarkGoja/loop_sum-12    	     282	   4206391 ns/op	 1117996 B/op	   39729 allocs/op
-BenchmarkGoja/loop_sum-12    	     279	   4242191 ns/op	 1117997 B/op	   39729 allocs/op
-BenchmarkGoja/loop_sum-12    	     279	   4250571 ns/op	 1117995 B/op	   39729 allocs/op
-BenchmarkGoja/sum_pow-12     	     226	   5130223 ns/op	 1197868 B/op	   49723 allocs/op
-BenchmarkGoja/sum_pow-12     	     232	   5200080 ns/op	 1197868 B/op	   49723 allocs/op
-BenchmarkGoja/sum_pow-12     	     229	   5296534 ns/op	 1197868 B/op	   49723 allocs/op
-BenchmarkGoja/sum_pow-12     	     231	   5102235 ns/op	 1197870 B/op	   49723 allocs/op
-BenchmarkGoja/sum_pow-12     	     229	   5229999 ns/op	 1197871 B/op	   49723 allocs/op
-BenchmarkGoja/closure_counter-12         	    2556	    434374 ns/op	  109752 B/op	    3514 allocs/op
-BenchmarkGoja/closure_counter-12         	    2590	    429788 ns/op	  109752 B/op	    3514 allocs/op
-BenchmarkGoja/closure_counter-12         	    2558	    429869 ns/op	  109752 B/op	    3514 allocs/op
-BenchmarkGoja/closure_counter-12         	    2548	    427692 ns/op	  109752 B/op	    3514 allocs/op
-BenchmarkGoja/closure_counter-12         	    2613	    431824 ns/op	  109752 B/op	    3514 allocs/op
-BenchmarkGoja/string_concat-12           	   13255	     90255 ns/op	   44080 B/op	     804 allocs/op
-BenchmarkGoja/string_concat-12           	   13152	     90435 ns/op	   44080 B/op	     804 allocs/op
-BenchmarkGoja/string_concat-12           	   13269	     90437 ns/op	   44080 B/op	     804 allocs/op
-BenchmarkGoja/string_concat-12           	   12602	     90141 ns/op	   44080 B/op	     804 allocs/op
-BenchmarkGoja/string_concat-12           	   13017	     90462 ns/op	   44080 B/op	     804 allocs/op
-BenchmarkGoja/string_repeat-12           	  899571	      1286 ns/op	     416 B/op	       8 allocs/op
-BenchmarkGoja/string_repeat-12           	  829275	      1270 ns/op	     416 B/op	       8 allocs/op
-BenchmarkGoja/string_repeat-12           	  938646	      1275 ns/op	     416 B/op	       8 allocs/op
-BenchmarkGoja/string_repeat-12           	  867865	      1285 ns/op	     416 B/op	       8 allocs/op
-BenchmarkGoja/string_repeat-12           	  828439	      1285 ns/op	     416 B/op	       8 allocs/op
-BenchmarkGoja/str_contains-12            	    1159	    980092 ns/op	  137336 B/op	    6502 allocs/op
-BenchmarkGoja/str_contains-12            	    1099	    980642 ns/op	  137336 B/op	    6502 allocs/op
-BenchmarkGoja/str_contains-12            	    1152	    992974 ns/op	  137336 B/op	    6502 allocs/op
-BenchmarkGoja/str_contains-12            	    1156	   1030604 ns/op	  137336 B/op	    6502 allocs/op
-BenchmarkGoja/str_contains-12            	    1170	    981504 ns/op	  137336 B/op	    6502 allocs/op
-BenchmarkGoja/array_dot-12               	    1665	    679394 ns/op	  138936 B/op	    5160 allocs/op
-BenchmarkGoja/array_dot-12               	    1688	    673071 ns/op	  138936 B/op	    5160 allocs/op
-BenchmarkGoja/array_dot-12               	    1690	    682359 ns/op	  138936 B/op	    5160 allocs/op
-BenchmarkGoja/array_dot-12               	    1705	    675075 ns/op	  138936 B/op	    5160 allocs/op
-BenchmarkGoja/array_dot-12               	    1683	    677136 ns/op	  138936 B/op	    5160 allocs/op
+cpu: Apple M5 Pro
+BenchmarkGoja/fib-18         	      87	  13631404 ns/op	    8136 B/op	     392 allocs/op
+BenchmarkGoja/fib-18         	      84	  13719289 ns/op	    8136 B/op	     392 allocs/op
+BenchmarkGoja/fib-18         	      86	  13646772 ns/op	    8136 B/op	     392 allocs/op
+BenchmarkGoja/fib-18         	      86	  13697203 ns/op	    8136 B/op	     392 allocs/op
+BenchmarkGoja/fib-18         	      85	  13823918 ns/op	    8136 B/op	     392 allocs/op
+BenchmarkGoja/fib_tail-18    	  512604	      2176 ns/op	    5184 B/op	      23 allocs/op
+BenchmarkGoja/fib_tail-18    	  539866	      2170 ns/op	    5184 B/op	      23 allocs/op
+BenchmarkGoja/fib_tail-18    	  534937	      2171 ns/op	    5184 B/op	      23 allocs/op
+BenchmarkGoja/fib_tail-18    	  539469	      2170 ns/op	    5184 B/op	      23 allocs/op
+BenchmarkGoja/fib_tail-18    	  534310	      2177 ns/op	    5184 B/op	      23 allocs/op
+BenchmarkGoja/loop_sum-18    	     987	   1205458 ns/op	 1117997 B/op	   39729 allocs/op
+BenchmarkGoja/loop_sum-18    	     987	   1184680 ns/op	 1117999 B/op	   39729 allocs/op
+BenchmarkGoja/loop_sum-18    	    1003	   1185546 ns/op	 1117997 B/op	   39729 allocs/op
+BenchmarkGoja/loop_sum-18    	    1006	   1189314 ns/op	 1117996 B/op	   39729 allocs/op
+BenchmarkGoja/loop_sum-18    	     998	   1191556 ns/op	 1117997 B/op	   39729 allocs/op
+BenchmarkGoja/sum_pow-18     	     853	   1397850 ns/op	 1197870 B/op	   49723 allocs/op
+BenchmarkGoja/sum_pow-18     	     854	   1398570 ns/op	 1197871 B/op	   49723 allocs/op
+BenchmarkGoja/sum_pow-18     	     852	   1413833 ns/op	 1197871 B/op	   49723 allocs/op
+BenchmarkGoja/sum_pow-18     	     843	   1412009 ns/op	 1197870 B/op	   49723 allocs/op
+BenchmarkGoja/sum_pow-18     	     850	   1402424 ns/op	 1197870 B/op	   49723 allocs/op
+BenchmarkGoja/closure_counter-18         	    8529	    137449 ns/op	  109720 B/op	    3514 allocs/op
+BenchmarkGoja/closure_counter-18         	    8623	    137903 ns/op	  109720 B/op	    3514 allocs/op
+BenchmarkGoja/closure_counter-18         	    8550	    137326 ns/op	  109720 B/op	    3514 allocs/op
+BenchmarkGoja/closure_counter-18         	    8610	    137431 ns/op	  109720 B/op	    3514 allocs/op
+BenchmarkGoja/closure_counter-18         	    8601	    136836 ns/op	  109720 B/op	    3514 allocs/op
+BenchmarkGoja/string_concat-18           	   52134	     23302 ns/op	   28608 B/op	     637 allocs/op
+BenchmarkGoja/string_concat-18           	   50751	     23007 ns/op	   28608 B/op	     637 allocs/op
+BenchmarkGoja/string_concat-18           	   52047	     22991 ns/op	   28608 B/op	     637 allocs/op
+BenchmarkGoja/string_concat-18           	   51907	     23060 ns/op	   28608 B/op	     637 allocs/op
+BenchmarkGoja/string_concat-18           	   51747	     22955 ns/op	   28608 B/op	     637 allocs/op
+BenchmarkGoja/string_repeat-18           	 1515207	       792.2 ns/op	     416 B/op	       8 allocs/op
+BenchmarkGoja/string_repeat-18           	 1514978	       792.9 ns/op	     416 B/op	       8 allocs/op
+BenchmarkGoja/string_repeat-18           	 1513524	       792.0 ns/op	     416 B/op	       8 allocs/op
+BenchmarkGoja/string_repeat-18           	 1508605	       795.6 ns/op	     416 B/op	       8 allocs/op
+BenchmarkGoja/string_repeat-18           	 1493428	       797.1 ns/op	     416 B/op	       8 allocs/op
+BenchmarkGoja/str_contains-18            	    2734	    432543 ns/op	  137337 B/op	    6502 allocs/op
+BenchmarkGoja/str_contains-18            	    2737	    431273 ns/op	  137336 B/op	    6502 allocs/op
+BenchmarkGoja/str_contains-18            	    2720	    433124 ns/op	  137337 B/op	    6502 allocs/op
+BenchmarkGoja/str_contains-18            	    2722	    435343 ns/op	  137336 B/op	    6502 allocs/op
+BenchmarkGoja/str_contains-18            	    2714	    434305 ns/op	  137337 B/op	    6502 allocs/op
+BenchmarkGoja/array_dot-18               	    5396	    218649 ns/op	  138905 B/op	    5160 allocs/op
+BenchmarkGoja/array_dot-18               	    5401	    219010 ns/op	  138905 B/op	    5160 allocs/op
+BenchmarkGoja/array_dot-18               	    5374	    220992 ns/op	  138904 B/op	    5160 allocs/op
+BenchmarkGoja/array_dot-18               	    5368	    220052 ns/op	  138904 B/op	    5160 allocs/op
+BenchmarkGoja/array_dot-18               	    5366	    221304 ns/op	  138904 B/op	    5160 allocs/op
 PASS
-ok  	github.com/jokruger/kavun-benchmark/bench/goja	66.180s
+ok  	github.com/jokruger/kavun-benchmark/bench/goja	61.753s
 goos: darwin
-goarch: amd64
+goarch: arm64
 pkg: github.com/jokruger/kavun-benchmark/bench/golua
-cpu: Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
-BenchmarkGoLua/fib-12         	      61	  19051014 ns/op	 2542720 B/op	  317817 allocs/op
-BenchmarkGoLua/fib-12         	      55	  19440511 ns/op	 2542716 B/op	  317817 allocs/op
-BenchmarkGoLua/fib-12         	      58	  19112270 ns/op	 2542713 B/op	  317817 allocs/op
-BenchmarkGoLua/fib-12         	      58	  18865150 ns/op	 2542717 B/op	  317817 allocs/op
-BenchmarkGoLua/fib-12         	      60	  19731432 ns/op	 2542725 B/op	  317817 allocs/op
-BenchmarkGoLua/fib_tail-12    	  459919	      2447 ns/op	     544 B/op	      47 allocs/op
-BenchmarkGoLua/fib_tail-12    	  449799	      2447 ns/op	     544 B/op	      47 allocs/op
-BenchmarkGoLua/fib_tail-12    	  441104	      2444 ns/op	     544 B/op	      47 allocs/op
-BenchmarkGoLua/fib_tail-12    	  451730	      2443 ns/op	     544 B/op	      47 allocs/op
-BenchmarkGoLua/fib_tail-12    	  426307	      2574 ns/op	     544 B/op	      47 allocs/op
-BenchmarkGoLua/loop_sum-12    	    2415	    462388 ns/op	  240171 B/op	   30006 allocs/op
-BenchmarkGoLua/loop_sum-12    	    2485	    462790 ns/op	  240169 B/op	   30006 allocs/op
-BenchmarkGoLua/loop_sum-12    	    2497	    462703 ns/op	  240169 B/op	   30006 allocs/op
-BenchmarkGoLua/loop_sum-12    	    2449	    464915 ns/op	  240170 B/op	   30006 allocs/op
-BenchmarkGoLua/loop_sum-12    	    2454	    467989 ns/op	  240169 B/op	   30006 allocs/op
-BenchmarkGoLua/sum_pow-12     	    1821	    636333 ns/op	  320138 B/op	   40002 allocs/op
-BenchmarkGoLua/sum_pow-12     	    1816	    633965 ns/op	  320138 B/op	   40002 allocs/op
-BenchmarkGoLua/sum_pow-12     	    1822	    635198 ns/op	  320138 B/op	   40002 allocs/op
-BenchmarkGoLua/sum_pow-12     	    1806	    634957 ns/op	  320138 B/op	   40002 allocs/op
-BenchmarkGoLua/sum_pow-12     	    1820	    638677 ns/op	  320138 B/op	   40002 allocs/op
-BenchmarkGoLua/closure_counter-12         	   10000	    102010 ns/op	   24256 B/op	    3011 allocs/op
-BenchmarkGoLua/closure_counter-12         	   10000	    103998 ns/op	   24256 B/op	    3011 allocs/op
-BenchmarkGoLua/closure_counter-12         	   10000	    101776 ns/op	   24256 B/op	    3011 allocs/op
-BenchmarkGoLua/closure_counter-12         	   10000	    100987 ns/op	   24256 B/op	    3011 allocs/op
-BenchmarkGoLua/closure_counter-12         	   10000	    100916 ns/op	   24256 B/op	    3011 allocs/op
-BenchmarkGoLua/string_concat-12           	   22671	     52716 ns/op	   40808 B/op	    1403 allocs/op
-BenchmarkGoLua/string_concat-12           	   22714	     52700 ns/op	   40808 B/op	    1403 allocs/op
-BenchmarkGoLua/string_concat-12           	   22816	     52563 ns/op	   40808 B/op	    1403 allocs/op
-BenchmarkGoLua/string_concat-12           	   22528	     52876 ns/op	   40808 B/op	    1403 allocs/op
-BenchmarkGoLua/string_concat-12           	   22652	     52655 ns/op	   40808 B/op	    1403 allocs/op
-BenchmarkGoLua/string_repeat-12           	 2255850	       528.7 ns/op	     400 B/op	       8 allocs/op
-BenchmarkGoLua/string_repeat-12           	 2267658	       535.5 ns/op	     400 B/op	       8 allocs/op
-BenchmarkGoLua/string_repeat-12           	 2258772	       526.4 ns/op	     400 B/op	       8 allocs/op
-BenchmarkGoLua/string_repeat-12           	 2248120	       529.6 ns/op	     400 B/op	       8 allocs/op
-BenchmarkGoLua/string_repeat-12           	 2257508	       533.6 ns/op	     400 B/op	       8 allocs/op
-BenchmarkGoLua/str_contains-12            	    1786	    635808 ns/op	   65216 B/op	    6008 allocs/op
-BenchmarkGoLua/str_contains-12            	    1761	    633008 ns/op	   65216 B/op	    6008 allocs/op
-BenchmarkGoLua/str_contains-12            	    1896	    634976 ns/op	   65216 B/op	    6008 allocs/op
-BenchmarkGoLua/str_contains-12            	    1780	    636093 ns/op	   65216 B/op	    6008 allocs/op
-BenchmarkGoLua/str_contains-12            	    1755	    636542 ns/op	   65216 B/op	    6008 allocs/op
-BenchmarkGoLua/array_dot-12               	    7206	    143513 ns/op	   74000 B/op	    4527 allocs/op
-BenchmarkGoLua/array_dot-12               	    7650	    141986 ns/op	   74000 B/op	    4527 allocs/op
-BenchmarkGoLua/array_dot-12               	    7644	    142385 ns/op	   74000 B/op	    4527 allocs/op
-BenchmarkGoLua/array_dot-12               	    8010	    141981 ns/op	   74000 B/op	    4527 allocs/op
-BenchmarkGoLua/array_dot-12               	    7953	    141941 ns/op	   74000 B/op	    4527 allocs/op
+cpu: Apple M5 Pro
+BenchmarkGoLua/fib-18         	     146	   8103832 ns/op	 2542759 B/op	  317817 allocs/op
+BenchmarkGoLua/fib-18         	     147	   8204556 ns/op	 2542717 B/op	  317817 allocs/op
+BenchmarkGoLua/fib-18         	     146	   8165128 ns/op	 2542721 B/op	  317817 allocs/op
+BenchmarkGoLua/fib-18         	     145	   8174985 ns/op	 2542723 B/op	  317817 allocs/op
+BenchmarkGoLua/fib-18         	     146	   8218701 ns/op	 2542718 B/op	  317817 allocs/op
+BenchmarkGoLua/fib_tail-18    	 1345274	       889.3 ns/op	     544 B/op	      47 allocs/op
+BenchmarkGoLua/fib_tail-18    	 1350536	       891.0 ns/op	     544 B/op	      47 allocs/op
+BenchmarkGoLua/fib_tail-18    	 1356258	       888.5 ns/op	     544 B/op	      47 allocs/op
+BenchmarkGoLua/fib_tail-18    	 1351998	       886.9 ns/op	     544 B/op	      47 allocs/op
+BenchmarkGoLua/fib_tail-18    	 1355118	       887.1 ns/op	     544 B/op	      47 allocs/op
+BenchmarkGoLua/loop_sum-18    	    6738	    173355 ns/op	  240170 B/op	   30006 allocs/op
+BenchmarkGoLua/loop_sum-18    	    6625	    172442 ns/op	  240169 B/op	   30006 allocs/op
+BenchmarkGoLua/loop_sum-18    	    6837	    172125 ns/op	  240169 B/op	   30006 allocs/op
+BenchmarkGoLua/loop_sum-18    	    6862	    172500 ns/op	  240170 B/op	   30006 allocs/op
+BenchmarkGoLua/loop_sum-18    	    6750	    173452 ns/op	  240169 B/op	   30006 allocs/op
+BenchmarkGoLua/sum_pow-18     	    5176	    226483 ns/op	  320138 B/op	   40002 allocs/op
+BenchmarkGoLua/sum_pow-18     	    5274	    227198 ns/op	  320138 B/op	   40002 allocs/op
+BenchmarkGoLua/sum_pow-18     	    5152	    227964 ns/op	  320138 B/op	   40002 allocs/op
+BenchmarkGoLua/sum_pow-18     	    5158	    229171 ns/op	  320138 B/op	   40002 allocs/op
+BenchmarkGoLua/sum_pow-18     	    5172	    227983 ns/op	  320138 B/op	   40002 allocs/op
+BenchmarkGoLua/closure_counter-18         	   30140	     39095 ns/op	   24256 B/op	    3011 allocs/op
+BenchmarkGoLua/closure_counter-18         	   30573	     39140 ns/op	   24256 B/op	    3011 allocs/op
+BenchmarkGoLua/closure_counter-18         	   30596	     39049 ns/op	   24256 B/op	    3011 allocs/op
+BenchmarkGoLua/closure_counter-18         	   30686	     38971 ns/op	   24256 B/op	    3011 allocs/op
+BenchmarkGoLua/closure_counter-18         	   30645	     39093 ns/op	   24256 B/op	    3011 allocs/op
+BenchmarkGoLua/string_concat-18           	   78609	     15259 ns/op	   40808 B/op	    1403 allocs/op
+BenchmarkGoLua/string_concat-18           	   78115	     15202 ns/op	   40808 B/op	    1403 allocs/op
+BenchmarkGoLua/string_concat-18           	   78724	     15148 ns/op	   40808 B/op	    1403 allocs/op
+BenchmarkGoLua/string_concat-18           	   78889	     15188 ns/op	   40808 B/op	    1403 allocs/op
+BenchmarkGoLua/string_concat-18           	   77534	     15220 ns/op	   40808 B/op	    1403 allocs/op
+BenchmarkGoLua/string_repeat-18           	 6725559	       178.4 ns/op	     400 B/op	       8 allocs/op
+BenchmarkGoLua/string_repeat-18           	 6710074	       178.3 ns/op	     400 B/op	       8 allocs/op
+BenchmarkGoLua/string_repeat-18           	 6689938	       178.9 ns/op	     400 B/op	       8 allocs/op
+BenchmarkGoLua/string_repeat-18           	 6726487	       178.7 ns/op	     400 B/op	       8 allocs/op
+BenchmarkGoLua/string_repeat-18           	 6632737	       178.7 ns/op	     400 B/op	       8 allocs/op
+BenchmarkGoLua/str_contains-18            	    3402	    344949 ns/op	   65216 B/op	    6008 allocs/op
+BenchmarkGoLua/str_contains-18            	    3458	    346187 ns/op	   65216 B/op	    6008 allocs/op
+BenchmarkGoLua/str_contains-18            	    3427	    345970 ns/op	   65216 B/op	    6008 allocs/op
+BenchmarkGoLua/str_contains-18            	    3427	    345300 ns/op	   65216 B/op	    6008 allocs/op
+BenchmarkGoLua/str_contains-18            	    3427	    345984 ns/op	   65216 B/op	    6008 allocs/op
+BenchmarkGoLua/array_dot-18               	   27026	     44001 ns/op	   74000 B/op	    4527 allocs/op
+BenchmarkGoLua/array_dot-18               	   26984	     44364 ns/op	   74000 B/op	    4527 allocs/op
+BenchmarkGoLua/array_dot-18               	   26736	     44266 ns/op	   74000 B/op	    4527 allocs/op
+BenchmarkGoLua/array_dot-18               	   27060	     44370 ns/op	   74000 B/op	    4527 allocs/op
+BenchmarkGoLua/array_dot-18               	   26965	     44364 ns/op	   74000 B/op	    4527 allocs/op
 PASS
-ok  	github.com/jokruger/kavun-benchmark/bench/golua	59.028s
+ok  	github.com/jokruger/kavun-benchmark/bench/golua	68.835s
 goos: darwin
-goarch: amd64
+goarch: arm64
 pkg: github.com/jokruger/kavun-benchmark/bench/gopherlua
-cpu: Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
-BenchmarkGopherLua/fib-12         	      60	  19824275 ns/op	   10777 B/op	      42 allocs/op
-BenchmarkGopherLua/fib-12         	      54	  19827694 ns/op	   10776 B/op	      42 allocs/op
-BenchmarkGopherLua/fib-12         	      55	  19441919 ns/op	   10777 B/op	      42 allocs/op
-BenchmarkGopherLua/fib-12         	      57	  19593309 ns/op	   10779 B/op	      42 allocs/op
-BenchmarkGopherLua/fib-12         	      55	  19638973 ns/op	   10777 B/op	      42 allocs/op
-BenchmarkGopherLua/fib_tail-12    	  337750	      3126 ns/op	    2960 B/op	      12 allocs/op
-BenchmarkGopherLua/fib_tail-12    	  361994	      3112 ns/op	    2960 B/op	      12 allocs/op
-BenchmarkGopherLua/fib_tail-12    	  360350	      3090 ns/op	    2960 B/op	      12 allocs/op
-BenchmarkGopherLua/fib_tail-12    	  359580	      3108 ns/op	    2960 B/op	      12 allocs/op
-BenchmarkGopherLua/fib_tail-12    	  368410	      3124 ns/op	    2960 B/op	      12 allocs/op
-BenchmarkGopherLua/loop_sum-12    	    3214	    355483 ns/op	  240624 B/op	     938 allocs/op
-BenchmarkGopherLua/loop_sum-12    	    3168	    355034 ns/op	  240624 B/op	     938 allocs/op
-BenchmarkGopherLua/loop_sum-12    	    3234	    356242 ns/op	  240624 B/op	     938 allocs/op
-BenchmarkGopherLua/loop_sum-12    	    3210	    356951 ns/op	  240624 B/op	     938 allocs/op
-BenchmarkGopherLua/loop_sum-12    	    3187	    353626 ns/op	  240624 B/op	     938 allocs/op
-BenchmarkGopherLua/sum_pow-12     	    2289	    487912 ns/op	  320576 B/op	    1250 allocs/op
-BenchmarkGopherLua/sum_pow-12     	    2371	    491126 ns/op	  320576 B/op	    1250 allocs/op
-BenchmarkGopherLua/sum_pow-12     	    2376	    489636 ns/op	  320576 B/op	    1250 allocs/op
-BenchmarkGopherLua/sum_pow-12     	    2306	    487067 ns/op	  320576 B/op	    1250 allocs/op
-BenchmarkGopherLua/sum_pow-12     	    2324	    511597 ns/op	  320577 B/op	    1250 allocs/op
-BenchmarkGopherLua/closure_counter-12         	   10000	    104087 ns/op	   23912 B/op	      94 allocs/op
-BenchmarkGopherLua/closure_counter-12         	   10000	    105546 ns/op	   23912 B/op	      94 allocs/op
-BenchmarkGopherLua/closure_counter-12         	    9786	    104473 ns/op	   23912 B/op	      94 allocs/op
-BenchmarkGopherLua/closure_counter-12         	   10000	    105035 ns/op	   23912 B/op	      94 allocs/op
-BenchmarkGopherLua/closure_counter-12         	   10000	    106070 ns/op	   23912 B/op	      94 allocs/op
-BenchmarkGopherLua/string_concat-12           	   41233	     28160 ns/op	   28656 B/op	     413 allocs/op
-BenchmarkGopherLua/string_concat-12           	   41976	     28593 ns/op	   28656 B/op	     413 allocs/op
-BenchmarkGopherLua/string_concat-12           	   41774	     28719 ns/op	   28656 B/op	     413 allocs/op
-BenchmarkGopherLua/string_concat-12           	   41769	     28304 ns/op	   28656 B/op	     413 allocs/op
-BenchmarkGopherLua/string_concat-12           	   41359	     28646 ns/op	   28656 B/op	     413 allocs/op
-BenchmarkGopherLua/string_repeat-12           	 1081260	      1104 ns/op	    3000 B/op	      11 allocs/op
-BenchmarkGopherLua/string_repeat-12           	  955266	      1112 ns/op	    3000 B/op	      11 allocs/op
-BenchmarkGopherLua/string_repeat-12           	 1000000	      1100 ns/op	    3000 B/op	      11 allocs/op
-BenchmarkGopherLua/string_repeat-12           	 1000000	      1115 ns/op	    3000 B/op	      11 allocs/op
-BenchmarkGopherLua/string_repeat-12           	  988970	      1112 ns/op	    3000 B/op	      11 allocs/op
-BenchmarkGopherLua/str_contains-12            	    2134	    527149 ns/op	   28760 B/op	    1077 allocs/op
-BenchmarkGopherLua/str_contains-12            	    2130	    528402 ns/op	   28760 B/op	    1077 allocs/op
-BenchmarkGopherLua/str_contains-12            	    2065	    530865 ns/op	   28760 B/op	    1077 allocs/op
-BenchmarkGopherLua/str_contains-12            	    2043	    535722 ns/op	   28760 B/op	    1077 allocs/op
-BenchmarkGopherLua/str_contains-12            	    2097	    537963 ns/op	   28759 B/op	    1077 allocs/op
-BenchmarkGopherLua/array_dot-12               	    8145	    128282 ns/op	   68848 B/op	     135 allocs/op
-BenchmarkGopherLua/array_dot-12               	    8895	    128119 ns/op	   68848 B/op	     135 allocs/op
-BenchmarkGopherLua/array_dot-12               	    8715	    128912 ns/op	   68848 B/op	     135 allocs/op
-BenchmarkGopherLua/array_dot-12               	    7968	    130237 ns/op	   68848 B/op	     135 allocs/op
-BenchmarkGopherLua/array_dot-12               	    8206	    130901 ns/op	   68848 B/op	     135 allocs/op
+cpu: Apple M5 Pro
+BenchmarkGopherLua/fib-18         	     132	   8903121 ns/op	   10777 B/op	      42 allocs/op
+BenchmarkGopherLua/fib-18         	     139	   8748092 ns/op	   10776 B/op	      42 allocs/op
+BenchmarkGopherLua/fib-18         	     139	   8679900 ns/op	   10776 B/op	      42 allocs/op
+BenchmarkGopherLua/fib-18         	     134	   8897304 ns/op	   10776 B/op	      42 allocs/op
+BenchmarkGopherLua/fib-18         	     133	   8960404 ns/op	   10775 B/op	      42 allocs/op
+BenchmarkGopherLua/fib_tail-18    	  915429	      1206 ns/op	    2960 B/op	      12 allocs/op
+BenchmarkGopherLua/fib_tail-18    	  926437	      1203 ns/op	    2960 B/op	      12 allocs/op
+BenchmarkGopherLua/fib_tail-18    	  955292	      1219 ns/op	    2960 B/op	      12 allocs/op
+BenchmarkGopherLua/fib_tail-18    	  948387	      1210 ns/op	    2960 B/op	      12 allocs/op
+BenchmarkGopherLua/fib_tail-18    	  982186	      1199 ns/op	    2960 B/op	      12 allocs/op
+BenchmarkGopherLua/loop_sum-18    	    9524	    124224 ns/op	  240624 B/op	     938 allocs/op
+BenchmarkGopherLua/loop_sum-18    	    9402	    124304 ns/op	  240624 B/op	     938 allocs/op
+BenchmarkGopherLua/loop_sum-18    	    9270	    124146 ns/op	  240624 B/op	     938 allocs/op
+BenchmarkGopherLua/loop_sum-18    	    9544	    124314 ns/op	  240624 B/op	     938 allocs/op
+BenchmarkGopherLua/loop_sum-18    	    9596	    124063 ns/op	  240624 B/op	     938 allocs/op
+BenchmarkGopherLua/sum_pow-18     	    6765	    174191 ns/op	  320576 B/op	    1250 allocs/op
+BenchmarkGopherLua/sum_pow-18     	    6860	    174172 ns/op	  320576 B/op	    1250 allocs/op
+BenchmarkGopherLua/sum_pow-18     	    6764	    173871 ns/op	  320576 B/op	    1250 allocs/op
+BenchmarkGopherLua/sum_pow-18     	    6846	    173911 ns/op	  320576 B/op	    1250 allocs/op
+BenchmarkGopherLua/sum_pow-18     	    6835	    174139 ns/op	  320576 B/op	    1250 allocs/op
+BenchmarkGopherLua/closure_counter-18         	   28496	     42068 ns/op	   23912 B/op	      94 allocs/op
+BenchmarkGopherLua/closure_counter-18         	   26882	     41958 ns/op	   23912 B/op	      94 allocs/op
+BenchmarkGopherLua/closure_counter-18         	   27534	     43576 ns/op	   23912 B/op	      94 allocs/op
+BenchmarkGopherLua/closure_counter-18         	   27762	     43058 ns/op	   23912 B/op	      94 allocs/op
+BenchmarkGopherLua/closure_counter-18         	   28506	     41887 ns/op	   23912 B/op	      94 allocs/op
+BenchmarkGopherLua/string_concat-18           	  119996	      9684 ns/op	   28656 B/op	     413 allocs/op
+BenchmarkGopherLua/string_concat-18           	  124218	      9498 ns/op	   28656 B/op	     413 allocs/op
+BenchmarkGopherLua/string_concat-18           	  124602	      9757 ns/op	   28656 B/op	     413 allocs/op
+BenchmarkGopherLua/string_concat-18           	  123366	      9550 ns/op	   28656 B/op	     413 allocs/op
+BenchmarkGopherLua/string_concat-18           	  125002	      9531 ns/op	   28656 B/op	     413 allocs/op
+BenchmarkGopherLua/string_repeat-18           	 2390899	       470.0 ns/op	    3000 B/op	      11 allocs/op
+BenchmarkGopherLua/string_repeat-18           	 2598374	       478.0 ns/op	    3000 B/op	      11 allocs/op
+BenchmarkGopherLua/string_repeat-18           	 2584263	       479.8 ns/op	    3000 B/op	      11 allocs/op
+BenchmarkGopherLua/string_repeat-18           	 2516690	       474.1 ns/op	    3000 B/op	      11 allocs/op
+BenchmarkGopherLua/string_repeat-18           	 2419130	       488.5 ns/op	    3000 B/op	      11 allocs/op
+BenchmarkGopherLua/str_contains-18            	    3470	    338032 ns/op	   28760 B/op	    1077 allocs/op
+BenchmarkGopherLua/str_contains-18            	    3513	    336908 ns/op	   28760 B/op	    1077 allocs/op
+BenchmarkGopherLua/str_contains-18            	    3526	    335602 ns/op	   28760 B/op	    1077 allocs/op
+BenchmarkGopherLua/str_contains-18            	    3543	    335397 ns/op	   28760 B/op	    1077 allocs/op
+BenchmarkGopherLua/str_contains-18            	    3542	    334384 ns/op	   28760 B/op	    1077 allocs/op
+BenchmarkGopherLua/array_dot-18               	   30255	     39695 ns/op	   68848 B/op	     135 allocs/op
+BenchmarkGopherLua/array_dot-18               	   29455	     39845 ns/op	   68848 B/op	     135 allocs/op
+BenchmarkGopherLua/array_dot-18               	   29973	     39951 ns/op	   68848 B/op	     135 allocs/op
+BenchmarkGopherLua/array_dot-18               	   29847	     39912 ns/op	   68848 B/op	     135 allocs/op
+BenchmarkGopherLua/array_dot-18               	   29874	     39830 ns/op	   68848 B/op	     135 allocs/op
 PASS
-ok  	github.com/jokruger/kavun-benchmark/bench/gopherlua	54.746s
+ok  	github.com/jokruger/kavun-benchmark/bench/gopherlua	66.518s
 goos: darwin
-goarch: amd64
+goarch: arm64
 pkg: github.com/jokruger/kavun-benchmark/bench/kavun
-cpu: Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
-BenchmarkKavun/fib-12         	      85	  13887634 ns/op	       8 B/op	       1 allocs/op
-BenchmarkKavun/fib-12         	      76	  13924473 ns/op	       8 B/op	       1 allocs/op
-BenchmarkKavun/fib-12         	      74	  13706249 ns/op	       8 B/op	       1 allocs/op
-BenchmarkKavun/fib-12         	      87	  13865659 ns/op	       8 B/op	       1 allocs/op
-BenchmarkKavun/fib-12         	      76	  13897394 ns/op	       8 B/op	       1 allocs/op
-BenchmarkKavun/fib_tail-12    	  797860	      1407 ns/op	       8 B/op	       1 allocs/op
-BenchmarkKavun/fib_tail-12    	  738846	      1389 ns/op	       8 B/op	       1 allocs/op
-BenchmarkKavun/fib_tail-12    	  741961	      1388 ns/op	       8 B/op	       1 allocs/op
-BenchmarkKavun/fib_tail-12    	  870968	      1379 ns/op	       8 B/op	       1 allocs/op
-BenchmarkKavun/fib_tail-12    	  867856	      1399 ns/op	       8 B/op	       1 allocs/op
-BenchmarkKavun/loop_sum-12    	    2792	    400715 ns/op	       8 B/op	       1 allocs/op
-BenchmarkKavun/loop_sum-12    	    2876	    387082 ns/op	       8 B/op	       1 allocs/op
-BenchmarkKavun/loop_sum-12    	    2853	    401312 ns/op	       8 B/op	       1 allocs/op
-BenchmarkKavun/loop_sum-12    	    2858	    384148 ns/op	       8 B/op	       1 allocs/op
-BenchmarkKavun/loop_sum-12    	    2850	    389193 ns/op	       8 B/op	       1 allocs/op
-BenchmarkKavun/sum_pow-12     	    2113	    536166 ns/op	       8 B/op	       1 allocs/op
-BenchmarkKavun/sum_pow-12     	    2041	    532638 ns/op	       8 B/op	       1 allocs/op
-BenchmarkKavun/sum_pow-12     	    2061	    534198 ns/op	       8 B/op	       1 allocs/op
-BenchmarkKavun/sum_pow-12     	    2130	    556964 ns/op	       8 B/op	       1 allocs/op
-BenchmarkKavun/sum_pow-12     	    1977	    560879 ns/op	       8 B/op	       1 allocs/op
-BenchmarkKavun/closure_counter-12         	   17298	     67991 ns/op	     136 B/op	       4 allocs/op
-BenchmarkKavun/closure_counter-12         	   17502	     68008 ns/op	     136 B/op	       4 allocs/op
-BenchmarkKavun/closure_counter-12         	   17140	     68274 ns/op	     136 B/op	       4 allocs/op
-BenchmarkKavun/closure_counter-12         	   17322	     68365 ns/op	     136 B/op	       4 allocs/op
-BenchmarkKavun/closure_counter-12         	   16714	     69486 ns/op	     136 B/op	       4 allocs/op
-BenchmarkKavun/string_concat-12           	   31399	     37845 ns/op	   24672 B/op	     399 allocs/op
-BenchmarkKavun/string_concat-12           	   27126	     37751 ns/op	   24672 B/op	     399 allocs/op
-BenchmarkKavun/string_concat-12           	   31790	     37595 ns/op	   24672 B/op	     399 allocs/op
-BenchmarkKavun/string_concat-12           	   31693	     37716 ns/op	   24672 B/op	     399 allocs/op
-BenchmarkKavun/string_concat-12           	   31723	     37840 ns/op	   24672 B/op	     399 allocs/op
-BenchmarkKavun/string_repeat-12           	 3272479	       371.0 ns/op	     224 B/op	       2 allocs/op
-BenchmarkKavun/string_repeat-12           	 3262639	       364.7 ns/op	     224 B/op	       2 allocs/op
-BenchmarkKavun/string_repeat-12           	 3241062	       364.8 ns/op	     224 B/op	       2 allocs/op
-BenchmarkKavun/string_repeat-12           	 3271468	       364.4 ns/op	     224 B/op	       2 allocs/op
-BenchmarkKavun/string_repeat-12           	 3279118	       364.7 ns/op	     224 B/op	       2 allocs/op
-BenchmarkKavun/str_contains-12            	    2736	    413546 ns/op	   33048 B/op	    1003 allocs/op
-BenchmarkKavun/str_contains-12            	    2610	    411254 ns/op	   33048 B/op	    1003 allocs/op
-BenchmarkKavun/str_contains-12            	    2667	    412547 ns/op	   33048 B/op	    1003 allocs/op
-BenchmarkKavun/str_contains-12            	    2642	    413239 ns/op	   33048 B/op	    1003 allocs/op
-BenchmarkKavun/str_contains-12            	    2684	    413738 ns/op	   33048 B/op	    1003 allocs/op
-BenchmarkKavun/array_dot-12               	   13087	     90619 ns/op	   24808 B/op	      11 allocs/op
-BenchmarkKavun/array_dot-12               	   13177	     91811 ns/op	   24808 B/op	      11 allocs/op
-BenchmarkKavun/array_dot-12               	   13117	     91033 ns/op	   24808 B/op	      11 allocs/op
-BenchmarkKavun/array_dot-12               	   13154	     91114 ns/op	   24808 B/op	      11 allocs/op
-BenchmarkKavun/array_dot-12               	   13206	     91186 ns/op	   24808 B/op	      11 allocs/op
+cpu: Apple M5 Pro
+BenchmarkKavun/fib-18         	     169	   6990828 ns/op	     104 B/op	       3 allocs/op
+BenchmarkKavun/fib-18         	     169	   6976518 ns/op	     104 B/op	       3 allocs/op
+BenchmarkKavun/fib-18         	     171	   6975901 ns/op	     104 B/op	       3 allocs/op
+BenchmarkKavun/fib-18         	     169	   6981140 ns/op	     104 B/op	       3 allocs/op
+BenchmarkKavun/fib-18         	     171	   6984328 ns/op	     104 B/op	       3 allocs/op
+BenchmarkKavun/fib_tail-18    	 1779121	       674.3 ns/op	     104 B/op	       3 allocs/op
+BenchmarkKavun/fib_tail-18    	 1783692	       672.1 ns/op	     104 B/op	       3 allocs/op
+BenchmarkKavun/fib_tail-18    	 1782554	       672.3 ns/op	     104 B/op	       3 allocs/op
+BenchmarkKavun/fib_tail-18    	 1780840	       675.5 ns/op	     104 B/op	       3 allocs/op
+BenchmarkKavun/fib_tail-18    	 1780438	       673.2 ns/op	     104 B/op	       3 allocs/op
+BenchmarkKavun/loop_sum-18    	    7288	    165306 ns/op	     104 B/op	       3 allocs/op
+BenchmarkKavun/loop_sum-18    	    7206	    164498 ns/op	     104 B/op	       3 allocs/op
+BenchmarkKavun/loop_sum-18    	    7320	    165316 ns/op	     104 B/op	       3 allocs/op
+BenchmarkKavun/loop_sum-18    	    7287	    164022 ns/op	     104 B/op	       3 allocs/op
+BenchmarkKavun/loop_sum-18    	    7302	    164728 ns/op	     104 B/op	       3 allocs/op
+BenchmarkKavun/sum_pow-18     	    6128	    195768 ns/op	     104 B/op	       3 allocs/op
+BenchmarkKavun/sum_pow-18     	    6162	    194856 ns/op	     104 B/op	       3 allocs/op
+BenchmarkKavun/sum_pow-18     	    6134	    194644 ns/op	     104 B/op	       3 allocs/op
+BenchmarkKavun/sum_pow-18     	    6114	    194860 ns/op	     104 B/op	       3 allocs/op
+BenchmarkKavun/sum_pow-18     	    6057	    195065 ns/op	     104 B/op	       3 allocs/op
+BenchmarkKavun/closure_counter-18         	   37722	     31656 ns/op	     168 B/op	       6 allocs/op
+BenchmarkKavun/closure_counter-18         	   38152	     31523 ns/op	     168 B/op	       6 allocs/op
+BenchmarkKavun/closure_counter-18         	   37987	     32030 ns/op	     168 B/op	       6 allocs/op
+BenchmarkKavun/closure_counter-18         	   37562	     31565 ns/op	     168 B/op	       6 allocs/op
+BenchmarkKavun/closure_counter-18         	   38143	     31506 ns/op	     168 B/op	       6 allocs/op
+BenchmarkKavun/string_concat-18           	   81210	     14647 ns/op	   24768 B/op	     401 allocs/op
+BenchmarkKavun/string_concat-18           	   81832	     14615 ns/op	   24768 B/op	     401 allocs/op
+BenchmarkKavun/string_concat-18           	   81405	     14632 ns/op	   24768 B/op	     401 allocs/op
+BenchmarkKavun/string_concat-18           	   81787	     14594 ns/op	   24768 B/op	     401 allocs/op
+BenchmarkKavun/string_concat-18           	   81499	     14639 ns/op	   24768 B/op	     401 allocs/op
+BenchmarkKavun/string_repeat-18           	 6065803	       195.4 ns/op	     320 B/op	       4 allocs/op
+BenchmarkKavun/string_repeat-18           	 6110408	       194.7 ns/op	     320 B/op	       4 allocs/op
+BenchmarkKavun/string_repeat-18           	 6161455	       194.4 ns/op	     320 B/op	       4 allocs/op
+BenchmarkKavun/string_repeat-18           	 6126100	       195.3 ns/op	     320 B/op	       4 allocs/op
+BenchmarkKavun/string_repeat-18           	 6149851	       193.9 ns/op	     320 B/op	       4 allocs/op
+BenchmarkKavun/str_contains-18            	    5041	    234532 ns/op	    1144 B/op	       5 allocs/op
+BenchmarkKavun/str_contains-18            	    5006	    234875 ns/op	    1144 B/op	       5 allocs/op
+BenchmarkKavun/str_contains-18            	    4923	    234995 ns/op	    1144 B/op	       5 allocs/op
+BenchmarkKavun/str_contains-18            	    5032	    234632 ns/op	    1144 B/op	       5 allocs/op
+BenchmarkKavun/str_contains-18            	    5018	    234945 ns/op	    1144 B/op	       5 allocs/op
+BenchmarkKavun/array_dot-18               	   32474	     37074 ns/op	   24904 B/op	      13 allocs/op
+BenchmarkKavun/array_dot-18               	   32374	     37133 ns/op	   24904 B/op	      13 allocs/op
+BenchmarkKavun/array_dot-18               	   32306	     41686 ns/op	   24904 B/op	      13 allocs/op
+BenchmarkKavun/array_dot-18               	   31873	     37100 ns/op	   24904 B/op	      13 allocs/op
+BenchmarkKavun/array_dot-18               	   32299	     37244 ns/op	   24904 B/op	      13 allocs/op
 PASS
-ok  	github.com/jokruger/kavun-benchmark/bench/kavun	68.240s
+ok  	github.com/jokruger/kavun-benchmark/bench/kavun	67.731s
 goos: darwin
-goarch: amd64
+goarch: arm64
 pkg: github.com/jokruger/kavun-benchmark/bench/risor
-cpu: Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
-BenchmarkRisor/fib-12         	      30	  39319055 ns/op	 4206095 B/op	  243204 allocs/op
-BenchmarkRisor/fib-12         	      28	  39360204 ns/op	 4205920 B/op	  243204 allocs/op
-BenchmarkRisor/fib-12         	      28	  39669303 ns/op	 4205920 B/op	  243204 allocs/op
-BenchmarkRisor/fib-12         	      28	  39947805 ns/op	 4205916 B/op	  243204 allocs/op
-BenchmarkRisor/fib-12         	      30	  39443051 ns/op	 4205918 B/op	  243204 allocs/op
-BenchmarkRisor/fib_tail-12    	   23247	     52047 ns/op	  316657 B/op	      74 allocs/op
-BenchmarkRisor/fib_tail-12    	   22491	     53486 ns/op	  316657 B/op	      74 allocs/op
-BenchmarkRisor/fib_tail-12    	   20514	     52655 ns/op	  316657 B/op	      74 allocs/op
-BenchmarkRisor/fib_tail-12    	   22593	     52896 ns/op	  316657 B/op	      74 allocs/op
-BenchmarkRisor/fib_tail-12    	   22251	     53125 ns/op	  316657 B/op	      74 allocs/op
-BenchmarkRisor/loop_sum-12    	     824	   1436977 ns/op	  630598 B/op	   19762 allocs/op
-BenchmarkRisor/loop_sum-12    	     835	   1431141 ns/op	  630597 B/op	   19762 allocs/op
-BenchmarkRisor/loop_sum-12    	     794	   1444009 ns/op	  630595 B/op	   19762 allocs/op
-BenchmarkRisor/loop_sum-12    	     814	   1428642 ns/op	  630596 B/op	   19762 allocs/op
-BenchmarkRisor/loop_sum-12    	     822	   1420377 ns/op	  630597 B/op	   19762 allocs/op
-BenchmarkRisor/sum_pow-12     	     662	   1805289 ns/op	  790550 B/op	   29758 allocs/op
-BenchmarkRisor/sum_pow-12     	     649	   1797179 ns/op	  790549 B/op	   29758 allocs/op
-BenchmarkRisor/sum_pow-12     	     657	   1788884 ns/op	  790548 B/op	   29758 allocs/op
-BenchmarkRisor/sum_pow-12     	     661	   1789650 ns/op	  790548 B/op	   29758 allocs/op
-BenchmarkRisor/sum_pow-12     	     658	   1798992 ns/op	  790548 B/op	   29758 allocs/op
-BenchmarkRisor/closure_counter-12         	    3998	    267828 ns/op	  339754 B/op	    1542 allocs/op
-BenchmarkRisor/closure_counter-12         	    4294	    268795 ns/op	  339754 B/op	    1542 allocs/op
-BenchmarkRisor/closure_counter-12         	    4344	    267782 ns/op	  339754 B/op	    1542 allocs/op
-BenchmarkRisor/closure_counter-12         	    4340	    268023 ns/op	  339753 B/op	    1542 allocs/op
-BenchmarkRisor/closure_counter-12         	    4255	    268103 ns/op	  339753 B/op	    1542 allocs/op
-BenchmarkRisor/string_concat-12           	   14696	     81822 ns/op	  341355 B/op	     438 allocs/op
-BenchmarkRisor/string_concat-12           	   14656	     82100 ns/op	  341355 B/op	     438 allocs/op
-BenchmarkRisor/string_concat-12           	   13372	     82815 ns/op	  341355 B/op	     438 allocs/op
-BenchmarkRisor/string_concat-12           	   14508	     82810 ns/op	  341355 B/op	     438 allocs/op
-BenchmarkRisor/string_concat-12           	   14413	     82101 ns/op	  341355 B/op	     438 allocs/op
-BenchmarkRisor/string_repeat-12           	   24291	     48159 ns/op	  315240 B/op	      42 allocs/op
-BenchmarkRisor/string_repeat-12           	   24213	     49039 ns/op	  315240 B/op	      42 allocs/op
-BenchmarkRisor/string_repeat-12           	   24318	     47966 ns/op	  315240 B/op	      42 allocs/op
-BenchmarkRisor/string_repeat-12           	   24355	     48497 ns/op	  315240 B/op	      42 allocs/op
-BenchmarkRisor/string_repeat-12           	   24183	     55356 ns/op	  315240 B/op	      42 allocs/op
-BenchmarkRisor/str_contains-12            	    2056	    560423 ns/op	  364339 B/op	    2035 allocs/op
-BenchmarkRisor/str_contains-12            	    2044	    561737 ns/op	  364340 B/op	    2035 allocs/op
-BenchmarkRisor/str_contains-12            	    2064	    563134 ns/op	  364339 B/op	    2035 allocs/op
-BenchmarkRisor/str_contains-12            	    2025	    564886 ns/op	  364339 B/op	    2035 allocs/op
-BenchmarkRisor/str_contains-12            	    2001	    565652 ns/op	  364339 B/op	    2035 allocs/op
-BenchmarkRisor/array_dot-12               	    5151	    208611 ns/op	  361298 B/op	    1890 allocs/op
-BenchmarkRisor/array_dot-12               	    5553	    208509 ns/op	  361298 B/op	    1890 allocs/op
-BenchmarkRisor/array_dot-12               	    5420	    208968 ns/op	  361298 B/op	    1890 allocs/op
-BenchmarkRisor/array_dot-12               	    5365	    209997 ns/op	  361298 B/op	    1890 allocs/op
-BenchmarkRisor/array_dot-12               	    5577	    208503 ns/op	  361298 B/op	    1890 allocs/op
+cpu: Apple M5 Pro
+BenchmarkRisor/fib-18         	      76	  15536065 ns/op	 4205918 B/op	  243204 allocs/op
+BenchmarkRisor/fib-18         	      75	  15667639 ns/op	 4205912 B/op	  243204 allocs/op
+BenchmarkRisor/fib-18         	      76	  15566861 ns/op	 4205911 B/op	  243204 allocs/op
+BenchmarkRisor/fib-18         	      75	  15732291 ns/op	 4205915 B/op	  243204 allocs/op
+BenchmarkRisor/fib-18         	      75	  15574567 ns/op	 4205918 B/op	  243204 allocs/op
+BenchmarkRisor/fib_tail-18    	   45422	     27588 ns/op	  316659 B/op	      74 allocs/op
+BenchmarkRisor/fib_tail-18    	   43297	     27671 ns/op	  316658 B/op	      74 allocs/op
+BenchmarkRisor/fib_tail-18    	   43150	     27806 ns/op	  316658 B/op	      74 allocs/op
+BenchmarkRisor/fib_tail-18    	   42897	     27694 ns/op	  316658 B/op	      74 allocs/op
+BenchmarkRisor/fib_tail-18    	   42625	     28308 ns/op	  316658 B/op	      74 allocs/op
+BenchmarkRisor/loop_sum-18    	    2946	    411864 ns/op	  630596 B/op	   19762 allocs/op
+BenchmarkRisor/loop_sum-18    	    2858	    410403 ns/op	  630597 B/op	   19762 allocs/op
+BenchmarkRisor/loop_sum-18    	    2961	    406478 ns/op	  630597 B/op	   19762 allocs/op
+BenchmarkRisor/loop_sum-18    	    2851	    408596 ns/op	  630597 B/op	   19762 allocs/op
+BenchmarkRisor/loop_sum-18    	    2889	    408700 ns/op	  630597 B/op	   19762 allocs/op
+BenchmarkRisor/sum_pow-18     	    2330	    508996 ns/op	  790549 B/op	   29758 allocs/op
+BenchmarkRisor/sum_pow-18     	    2367	    505301 ns/op	  790549 B/op	   29758 allocs/op
+BenchmarkRisor/sum_pow-18     	    2310	    510159 ns/op	  790549 B/op	   29758 allocs/op
+BenchmarkRisor/sum_pow-18     	    2331	    504767 ns/op	  790550 B/op	   29758 allocs/op
+BenchmarkRisor/sum_pow-18     	    2371	    504427 ns/op	  790549 B/op	   29758 allocs/op
+BenchmarkRisor/closure_counter-18         	   12675	     94346 ns/op	  339755 B/op	    1542 allocs/op
+BenchmarkRisor/closure_counter-18         	   12625	     94385 ns/op	  339754 B/op	    1542 allocs/op
+BenchmarkRisor/closure_counter-18         	   12724	     95215 ns/op	  339754 B/op	    1542 allocs/op
+BenchmarkRisor/closure_counter-18         	   12726	     94463 ns/op	  339755 B/op	    1542 allocs/op
+BenchmarkRisor/closure_counter-18         	   12775	     94690 ns/op	  339754 B/op	    1542 allocs/op
+BenchmarkRisor/string_concat-18           	   31730	     37604 ns/op	  341357 B/op	     438 allocs/op
+BenchmarkRisor/string_concat-18           	   31399	     38077 ns/op	  341356 B/op	     438 allocs/op
+BenchmarkRisor/string_concat-18           	   31741	     38342 ns/op	  341356 B/op	     438 allocs/op
+BenchmarkRisor/string_concat-18           	   31113	     38313 ns/op	  341357 B/op	     438 allocs/op
+BenchmarkRisor/string_concat-18           	   31296	     38282 ns/op	  341357 B/op	     438 allocs/op
+BenchmarkRisor/string_repeat-18           	   44142	     27090 ns/op	  315242 B/op	      42 allocs/op
+BenchmarkRisor/string_repeat-18           	   44199	     27186 ns/op	  315242 B/op	      42 allocs/op
+BenchmarkRisor/string_repeat-18           	   44174	     27108 ns/op	  315242 B/op	      42 allocs/op
+BenchmarkRisor/string_repeat-18           	   43555	     27145 ns/op	  315242 B/op	      42 allocs/op
+BenchmarkRisor/string_repeat-18           	   43742	     27263 ns/op	  315242 B/op	      42 allocs/op
+BenchmarkRisor/str_contains-18            	    3840	    303262 ns/op	  364339 B/op	    2035 allocs/op
+BenchmarkRisor/str_contains-18            	    3921	    301009 ns/op	  364340 B/op	    2035 allocs/op
+BenchmarkRisor/str_contains-18            	    3927	    317598 ns/op	  364340 B/op	    2035 allocs/op
+BenchmarkRisor/str_contains-18            	    3960	    301078 ns/op	  364339 B/op	    2035 allocs/op
+BenchmarkRisor/str_contains-18            	    3979	    302463 ns/op	  364340 B/op	    2035 allocs/op
+BenchmarkRisor/array_dot-18               	   15358	     78056 ns/op	  361299 B/op	    1890 allocs/op
+BenchmarkRisor/array_dot-18               	   15104	     79880 ns/op	  361298 B/op	    1890 allocs/op
+BenchmarkRisor/array_dot-18               	   15229	     78721 ns/op	  361299 B/op	    1890 allocs/op
+BenchmarkRisor/array_dot-18               	   15226	     79348 ns/op	  361298 B/op	    1890 allocs/op
+BenchmarkRisor/array_dot-18               	   15154	     79777 ns/op	  361298 B/op	    1890 allocs/op
 PASS
-ok  	github.com/jokruger/kavun-benchmark/bench/risor	65.946s
+ok  	github.com/jokruger/kavun-benchmark/bench/risor	69.428s
 goos: darwin
-goarch: amd64
+goarch: arm64
 pkg: github.com/jokruger/kavun-benchmark/bench/starlark
-cpu: Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
-BenchmarkStarlark/fib-12         	      22	  50683100 ns/op	19425829 B/op	  242828 allocs/op
-BenchmarkStarlark/fib-12         	      22	  50995864 ns/op	19426042 B/op	  242828 allocs/op
-BenchmarkStarlark/fib-12         	      22	  50865776 ns/op	19425770 B/op	  242828 allocs/op
-BenchmarkStarlark/fib-12         	      22	  50683305 ns/op	19425800 B/op	  242828 allocs/op
-BenchmarkStarlark/fib-12         	      22	  50776835 ns/op	19425821 B/op	  242828 allocs/op
-BenchmarkStarlark/fib_tail-12    	  148831	      7734 ns/op	    5224 B/op	      58 allocs/op
-BenchmarkStarlark/fib_tail-12    	  150885	      7754 ns/op	    5224 B/op	      58 allocs/op
-BenchmarkStarlark/fib_tail-12    	  149686	      7731 ns/op	    5224 B/op	      58 allocs/op
-BenchmarkStarlark/fib_tail-12    	  151434	      7730 ns/op	    5224 B/op	      58 allocs/op
-BenchmarkStarlark/fib_tail-12    	  149198	      7782 ns/op	    5224 B/op	      58 allocs/op
-BenchmarkStarlark/loop_sum-12    	    1938	    592477 ns/op	    1016 B/op	      19 allocs/op
-BenchmarkStarlark/loop_sum-12    	    1843	    585052 ns/op	    1016 B/op	      19 allocs/op
-BenchmarkStarlark/loop_sum-12    	    1945	    590526 ns/op	    1016 B/op	      19 allocs/op
-BenchmarkStarlark/loop_sum-12    	    1857	    589275 ns/op	    1016 B/op	      19 allocs/op
-BenchmarkStarlark/loop_sum-12    	    1914	    729721 ns/op	    1016 B/op	      19 allocs/op
-BenchmarkStarlark/sum_pow-12     	     554	   2145318 ns/op	 1042728 B/op	   40711 allocs/op
-BenchmarkStarlark/sum_pow-12     	     554	   2147874 ns/op	 1042727 B/op	   40711 allocs/op
-BenchmarkStarlark/sum_pow-12     	     553	   2158393 ns/op	 1042726 B/op	   40711 allocs/op
-BenchmarkStarlark/sum_pow-12     	     550	   2177258 ns/op	 1042725 B/op	   40711 allocs/op
-BenchmarkStarlark/sum_pow-12     	     550	   2161697 ns/op	 1042726 B/op	   40711 allocs/op
-BenchmarkStarlark/closure_counter-12         	    4930	    228615 ns/op	   65320 B/op	    1028 allocs/op
-BenchmarkStarlark/closure_counter-12         	    4839	    228663 ns/op	   65320 B/op	    1028 allocs/op
-BenchmarkStarlark/closure_counter-12         	    4771	    232372 ns/op	   65320 B/op	    1028 allocs/op
-BenchmarkStarlark/closure_counter-12         	    4896	    231139 ns/op	   65320 B/op	    1028 allocs/op
-BenchmarkStarlark/closure_counter-12         	    4634	    228884 ns/op	   65320 B/op	    1028 allocs/op
-BenchmarkStarlark/string_concat-12           	   41786	     28480 ns/op	   25720 B/op	     420 allocs/op
-BenchmarkStarlark/string_concat-12           	   40660	     28478 ns/op	   25720 B/op	     420 allocs/op
-BenchmarkStarlark/string_concat-12           	   41689	     28515 ns/op	   25720 B/op	     420 allocs/op
-BenchmarkStarlark/string_concat-12           	   41646	     28477 ns/op	   25720 B/op	     420 allocs/op
-BenchmarkStarlark/string_concat-12           	   41743	     28609 ns/op	   25720 B/op	     420 allocs/op
-BenchmarkStarlark/string_repeat-12           	 1306465	       917.0 ns/op	    1096 B/op	      17 allocs/op
-BenchmarkStarlark/string_repeat-12           	 1277654	       923.9 ns/op	    1096 B/op	      17 allocs/op
-BenchmarkStarlark/string_repeat-12           	 1303735	       917.8 ns/op	    1096 B/op	      17 allocs/op
-BenchmarkStarlark/string_repeat-12           	 1282449	       915.5 ns/op	    1096 B/op	      17 allocs/op
-BenchmarkStarlark/string_repeat-12           	 1306586	       919.7 ns/op	    1096 B/op	      17 allocs/op
-BenchmarkStarlark/str_contains-12            	    2710	    419354 ns/op	    2200 B/op	      24 allocs/op
-BenchmarkStarlark/str_contains-12            	    2551	    412554 ns/op	    2200 B/op	      24 allocs/op
-BenchmarkStarlark/str_contains-12            	    2546	    417720 ns/op	    2200 B/op	      24 allocs/op
-BenchmarkStarlark/str_contains-12            	    2682	    411462 ns/op	    2200 B/op	      24 allocs/op
-BenchmarkStarlark/str_contains-12            	    2505	    413813 ns/op	    2200 B/op	      24 allocs/op
-BenchmarkStarlark/array_dot-12               	    8172	    138592 ns/op	   17712 B/op	      32 allocs/op
-BenchmarkStarlark/array_dot-12               	    8468	    137371 ns/op	   17712 B/op	      32 allocs/op
-BenchmarkStarlark/array_dot-12               	    7458	    134587 ns/op	   17712 B/op	      32 allocs/op
-BenchmarkStarlark/array_dot-12               	    7966	    133540 ns/op	   17712 B/op	      32 allocs/op
-BenchmarkStarlark/array_dot-12               	    8469	    133910 ns/op	   17712 B/op	      32 allocs/op
+cpu: Apple M5 Pro
+BenchmarkStarlark/fib-18         	      72	  16389044 ns/op	19425800 B/op	  242828 allocs/op
+BenchmarkStarlark/fib-18         	      72	  16411479 ns/op	19425802 B/op	  242828 allocs/op
+BenchmarkStarlark/fib-18         	      72	  16623272 ns/op	19425831 B/op	  242828 allocs/op
+BenchmarkStarlark/fib-18         	      69	  16543391 ns/op	19425816 B/op	  242828 allocs/op
+BenchmarkStarlark/fib-18         	      72	  16551075 ns/op	19425797 B/op	  242828 allocs/op
+BenchmarkStarlark/fib_tail-18    	  497218	      2361 ns/op	    5224 B/op	      58 allocs/op
+BenchmarkStarlark/fib_tail-18    	  507574	      2366 ns/op	    5224 B/op	      58 allocs/op
+BenchmarkStarlark/fib_tail-18    	  505111	      2372 ns/op	    5224 B/op	      58 allocs/op
+BenchmarkStarlark/fib_tail-18    	  499314	      2359 ns/op	    5224 B/op	      58 allocs/op
+BenchmarkStarlark/fib_tail-18    	  500476	      2364 ns/op	    5224 B/op	      58 allocs/op
+BenchmarkStarlark/loop_sum-18    	    5808	    197346 ns/op	     992 B/op	      17 allocs/op
+BenchmarkStarlark/loop_sum-18    	    6074	    196561 ns/op	     992 B/op	      17 allocs/op
+BenchmarkStarlark/loop_sum-18    	    6003	    196793 ns/op	     992 B/op	      17 allocs/op
+BenchmarkStarlark/loop_sum-18    	    5958	    196913 ns/op	     992 B/op	      17 allocs/op
+BenchmarkStarlark/loop_sum-18    	    6016	    198351 ns/op	     992 B/op	      17 allocs/op
+BenchmarkStarlark/sum_pow-18     	    2010	    592374 ns/op	 1042703 B/op	   40709 allocs/op
+BenchmarkStarlark/sum_pow-18     	    2017	    588732 ns/op	 1042703 B/op	   40709 allocs/op
+BenchmarkStarlark/sum_pow-18     	    2022	    589270 ns/op	 1042702 B/op	   40709 allocs/op
+BenchmarkStarlark/sum_pow-18     	    2018	    590858 ns/op	 1042703 B/op	   40709 allocs/op
+BenchmarkStarlark/sum_pow-18     	    1827	    593081 ns/op	 1042702 B/op	   40709 allocs/op
+BenchmarkStarlark/closure_counter-18         	   15926	     75144 ns/op	   65296 B/op	    1026 allocs/op
+BenchmarkStarlark/closure_counter-18         	   15974	     75196 ns/op	   65296 B/op	    1026 allocs/op
+BenchmarkStarlark/closure_counter-18         	   15960	     75138 ns/op	   65296 B/op	    1026 allocs/op
+BenchmarkStarlark/closure_counter-18         	   15954	     75182 ns/op	   65296 B/op	    1026 allocs/op
+BenchmarkStarlark/closure_counter-18         	   15915	     75905 ns/op	   65296 B/op	    1026 allocs/op
+BenchmarkStarlark/string_concat-18           	  134655	      8839 ns/op	   25672 B/op	     417 allocs/op
+BenchmarkStarlark/string_concat-18           	  133672	      8879 ns/op	   25672 B/op	     417 allocs/op
+BenchmarkStarlark/string_concat-18           	  134620	      8865 ns/op	   25672 B/op	     417 allocs/op
+BenchmarkStarlark/string_concat-18           	  133976	      8876 ns/op	   25672 B/op	     417 allocs/op
+BenchmarkStarlark/string_concat-18           	  134708	      8870 ns/op	   25672 B/op	     417 allocs/op
+BenchmarkStarlark/string_repeat-18           	 4205583	       281.9 ns/op	    1080 B/op	      16 allocs/op
+BenchmarkStarlark/string_repeat-18           	 4243786	       283.6 ns/op	    1080 B/op	      16 allocs/op
+BenchmarkStarlark/string_repeat-18           	 4233966	       282.6 ns/op	    1080 B/op	      16 allocs/op
+BenchmarkStarlark/string_repeat-18           	 4259048	       282.0 ns/op	    1080 B/op	      16 allocs/op
+BenchmarkStarlark/string_repeat-18           	 4238082	       283.2 ns/op	    1080 B/op	      16 allocs/op
+BenchmarkStarlark/str_contains-18            	    4593	    258191 ns/op	    2176 B/op	      22 allocs/op
+BenchmarkStarlark/str_contains-18            	    4606	    258056 ns/op	    2176 B/op	      22 allocs/op
+BenchmarkStarlark/str_contains-18            	    4608	    257571 ns/op	    2176 B/op	      22 allocs/op
+BenchmarkStarlark/str_contains-18            	    4636	    258108 ns/op	    2176 B/op	      22 allocs/op
+BenchmarkStarlark/str_contains-18            	    4638	    258994 ns/op	    2176 B/op	      22 allocs/op
+BenchmarkStarlark/array_dot-18               	   25756	     46579 ns/op	   17664 B/op	      28 allocs/op
+BenchmarkStarlark/array_dot-18               	   25713	     46594 ns/op	   17664 B/op	      28 allocs/op
+BenchmarkStarlark/array_dot-18               	   25328	     46756 ns/op	   17664 B/op	      28 allocs/op
+BenchmarkStarlark/array_dot-18               	   25729	     46681 ns/op	   17664 B/op	      28 allocs/op
+BenchmarkStarlark/array_dot-18               	   25711	     46554 ns/op	   17664 B/op	      28 allocs/op
 PASS
-ok  	github.com/jokruger/kavun-benchmark/bench/starlark	64.791s
+ok  	github.com/jokruger/kavun-benchmark/bench/starlark	63.674s
 goos: darwin
-goarch: amd64
+goarch: arm64
 pkg: github.com/jokruger/kavun-benchmark/bench/tengo
-cpu: Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
-BenchmarkTengo/fib-12         	      67	  16449685 ns/op	 2632864 B/op	  317814 allocs/op
-BenchmarkTengo/fib-12         	      68	  16664683 ns/op	 2632776 B/op	  317814 allocs/op
-BenchmarkTengo/fib-12         	      67	  16691184 ns/op	 2632787 B/op	  317814 allocs/op
-BenchmarkTengo/fib-12         	      63	  16301945 ns/op	 2632790 B/op	  317814 allocs/op
-BenchmarkTengo/fib-12         	      64	  16321864 ns/op	 2632787 B/op	  317814 allocs/op
-BenchmarkTengo/fib_tail-12    	   71013	     17444 ns/op	   90609 B/op	      44 allocs/op
-BenchmarkTengo/fib_tail-12    	   69954	     17140 ns/op	   90608 B/op	      44 allocs/op
-BenchmarkTengo/fib_tail-12    	   69699	     17123 ns/op	   90608 B/op	      44 allocs/op
-BenchmarkTengo/fib_tail-12    	   68986	     17480 ns/op	   90608 B/op	      44 allocs/op
-BenchmarkTengo/fib_tail-12    	   67608	     17301 ns/op	   90608 B/op	      44 allocs/op
-BenchmarkTengo/loop_sum-12    	    1525	    734782 ns/op	  250304 B/op	   20006 allocs/op
-BenchmarkTengo/loop_sum-12    	    1603	    718869 ns/op	  250304 B/op	   20006 allocs/op
-BenchmarkTengo/loop_sum-12    	    1590	    726891 ns/op	  250304 B/op	   20006 allocs/op
-BenchmarkTengo/loop_sum-12    	    1606	    730335 ns/op	  250304 B/op	   20006 allocs/op
-BenchmarkTengo/loop_sum-12    	    1558	    740644 ns/op	  250304 B/op	   20006 allocs/op
-BenchmarkTengo/sum_pow-12     	    1172	    995298 ns/op	  330273 B/op	   30002 allocs/op
-BenchmarkTengo/sum_pow-12     	    1180	    996728 ns/op	  330273 B/op	   30002 allocs/op
-BenchmarkTengo/sum_pow-12     	    1156	   1002043 ns/op	  330273 B/op	   30002 allocs/op
-BenchmarkTengo/sum_pow-12     	    1168	    996587 ns/op	  330273 B/op	   30002 allocs/op
-BenchmarkTengo/sum_pow-12     	    1177	    998408 ns/op	  330273 B/op	   30002 allocs/op
-BenchmarkTengo/closure_counter-12         	    9735	    116960 ns/op	  106416 B/op	    2010 allocs/op
-BenchmarkTengo/closure_counter-12         	    9350	    118592 ns/op	  106416 B/op	    2010 allocs/op
-BenchmarkTengo/closure_counter-12         	    8782	    118337 ns/op	  106416 B/op	    2010 allocs/op
-BenchmarkTengo/closure_counter-12         	    9892	    118477 ns/op	  106416 B/op	    2010 allocs/op
-BenchmarkTengo/closure_counter-12         	    9178	    117545 ns/op	  106416 B/op	    2010 allocs/op
-BenchmarkTengo/string_concat-12           	   24994	     58947 ns/op	  123016 B/op	     606 allocs/op
-BenchmarkTengo/string_concat-12           	   21813	     47683 ns/op	  123016 B/op	     606 allocs/op
-BenchmarkTengo/string_concat-12           	   25519	     47024 ns/op	  123016 B/op	     606 allocs/op
-BenchmarkTengo/string_concat-12           	   25357	     47728 ns/op	  123016 B/op	     606 allocs/op
-BenchmarkTengo/string_concat-12           	   24621	     48200 ns/op	  123016 B/op	     606 allocs/op
-BenchmarkTengo/string_repeat-12           	   74438	     16135 ns/op	   90608 B/op	      10 allocs/op
-BenchmarkTengo/string_repeat-12           	   72259	     16291 ns/op	   90608 B/op	      10 allocs/op
-BenchmarkTengo/string_repeat-12           	   73098	     16116 ns/op	   90608 B/op	      10 allocs/op
-BenchmarkTengo/string_repeat-12           	   70995	     16317 ns/op	   90608 B/op	      10 allocs/op
-BenchmarkTengo/string_repeat-12           	   73363	     16267 ns/op	   90608 B/op	      10 allocs/op
-BenchmarkTengo/str_contains-12            	    2110	    513405 ns/op	  143392 B/op	    3507 allocs/op
-BenchmarkTengo/str_contains-12            	    2164	    510424 ns/op	  143392 B/op	    3507 allocs/op
-BenchmarkTengo/str_contains-12            	    2187	    506405 ns/op	  143392 B/op	    3507 allocs/op
-BenchmarkTengo/str_contains-12            	    2234	    500325 ns/op	  143392 B/op	    3507 allocs/op
-BenchmarkTengo/str_contains-12            	    2262	    501346 ns/op	  143392 B/op	    3507 allocs/op
-BenchmarkTengo/array_dot-12               	    7330	    149643 ns/op	  155992 B/op	    3527 allocs/op
-BenchmarkTengo/array_dot-12               	    7970	    149713 ns/op	  155992 B/op	    3527 allocs/op
-BenchmarkTengo/array_dot-12               	    7446	    149355 ns/op	  155992 B/op	    3527 allocs/op
-BenchmarkTengo/array_dot-12               	    7494	    150495 ns/op	  155992 B/op	    3527 allocs/op
-BenchmarkTengo/array_dot-12               	    7341	    148982 ns/op	  155992 B/op	    3527 allocs/op
+cpu: Apple M5 Pro
+BenchmarkTengo/fib-18         	     157	   7540352 ns/op	 2632790 B/op	  317814 allocs/op
+BenchmarkTengo/fib-18         	     158	   7628104 ns/op	 2632822 B/op	  317814 allocs/op
+BenchmarkTengo/fib-18         	     158	   7537315 ns/op	 2632791 B/op	  317814 allocs/op
+BenchmarkTengo/fib-18         	     158	   7533506 ns/op	 2632791 B/op	  317814 allocs/op
+BenchmarkTengo/fib-18         	     159	   7523560 ns/op	 2632783 B/op	  317814 allocs/op
+BenchmarkTengo/fib_tail-18    	  160594	      8008 ns/op	   90608 B/op	      44 allocs/op
+BenchmarkTengo/fib_tail-18    	  145687	      8277 ns/op	   90608 B/op	      44 allocs/op
+BenchmarkTengo/fib_tail-18    	  145009	      8333 ns/op	   90608 B/op	      44 allocs/op
+BenchmarkTengo/fib_tail-18    	  144022	      8398 ns/op	   90608 B/op	      44 allocs/op
+BenchmarkTengo/fib_tail-18    	  143760	      8446 ns/op	   90608 B/op	      44 allocs/op
+BenchmarkTengo/loop_sum-18    	    3782	    299430 ns/op	  250304 B/op	   20006 allocs/op
+BenchmarkTengo/loop_sum-18    	    4005	    298887 ns/op	  250304 B/op	   20006 allocs/op
+BenchmarkTengo/loop_sum-18    	    4006	    299444 ns/op	  250304 B/op	   20006 allocs/op
+BenchmarkTengo/loop_sum-18    	    3978	    299269 ns/op	  250304 B/op	   20006 allocs/op
+BenchmarkTengo/loop_sum-18    	    3980	    299817 ns/op	  250304 B/op	   20006 allocs/op
+BenchmarkTengo/sum_pow-18     	    3171	    375809 ns/op	  330273 B/op	   30002 allocs/op
+BenchmarkTengo/sum_pow-18     	    3183	    376108 ns/op	  330273 B/op	   30002 allocs/op
+BenchmarkTengo/sum_pow-18     	    3144	    399763 ns/op	  330273 B/op	   30002 allocs/op
+BenchmarkTengo/sum_pow-18     	    3160	    375938 ns/op	  330273 B/op	   30002 allocs/op
+BenchmarkTengo/sum_pow-18     	    3169	    375850 ns/op	  330273 B/op	   30002 allocs/op
+BenchmarkTengo/closure_counter-18         	   23427	     51213 ns/op	  106416 B/op	    2010 allocs/op
+BenchmarkTengo/closure_counter-18         	   23448	     51184 ns/op	  106416 B/op	    2010 allocs/op
+BenchmarkTengo/closure_counter-18         	   23424	     51159 ns/op	  106416 B/op	    2010 allocs/op
+BenchmarkTengo/closure_counter-18         	   23486	     51350 ns/op	  106416 B/op	    2010 allocs/op
+BenchmarkTengo/closure_counter-18         	   23517	     51062 ns/op	  106416 B/op	    2010 allocs/op
+BenchmarkTengo/string_concat-18           	   59715	     20041 ns/op	  123016 B/op	     606 allocs/op
+BenchmarkTengo/string_concat-18           	   59834	     20086 ns/op	  123016 B/op	     606 allocs/op
+BenchmarkTengo/string_concat-18           	   59192	     19951 ns/op	  123016 B/op	     606 allocs/op
+BenchmarkTengo/string_concat-18           	   60385	     20091 ns/op	  123016 B/op	     606 allocs/op
+BenchmarkTengo/string_concat-18           	   59773	     20078 ns/op	  123016 B/op	     606 allocs/op
+BenchmarkTengo/string_repeat-18           	  165796	      7202 ns/op	   90608 B/op	      10 allocs/op
+BenchmarkTengo/string_repeat-18           	  166155	      6750 ns/op	   90608 B/op	      10 allocs/op
+BenchmarkTengo/string_repeat-18           	  186175	      6493 ns/op	   90608 B/op	      10 allocs/op
+BenchmarkTengo/string_repeat-18           	  183349	      6448 ns/op	   90608 B/op	      10 allocs/op
+BenchmarkTengo/string_repeat-18           	  181773	      6453 ns/op	   90608 B/op	      10 allocs/op
+BenchmarkTengo/str_contains-18            	    3987	    294937 ns/op	  143392 B/op	    3507 allocs/op
+BenchmarkTengo/str_contains-18            	    4024	    294432 ns/op	  143392 B/op	    3507 allocs/op
+BenchmarkTengo/str_contains-18            	    4035	    296608 ns/op	  143392 B/op	    3507 allocs/op
+BenchmarkTengo/str_contains-18            	    4053	    295444 ns/op	  143392 B/op	    3507 allocs/op
+BenchmarkTengo/str_contains-18            	    4046	    294291 ns/op	  143392 B/op	    3507 allocs/op
+BenchmarkTengo/array_dot-18               	   18276	     65584 ns/op	  155992 B/op	    3527 allocs/op
+BenchmarkTengo/array_dot-18               	   18297	     65571 ns/op	  155992 B/op	    3527 allocs/op
+BenchmarkTengo/array_dot-18               	   18319	     65465 ns/op	  155992 B/op	    3527 allocs/op
+BenchmarkTengo/array_dot-18               	   18351	     65621 ns/op	  155992 B/op	    3527 allocs/op
+BenchmarkTengo/array_dot-18               	   18386	     65924 ns/op	  155992 B/op	    3527 allocs/op
 PASS
-ok  	github.com/jokruger/kavun-benchmark/bench/tengo	58.200s
+ok  	github.com/jokruger/kavun-benchmark/bench/tengo	66.317s
